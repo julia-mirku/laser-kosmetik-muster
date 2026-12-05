@@ -1081,18 +1081,19 @@ html.rosa body .tabs .tab:not([aria-selected="true"]):hover:not(#zz){background:
 <style id="kon-fix">#kontakt .ft-k:not(#zz){border-top:0;padding-top:4px}#kontakt .credit-k:not(#zz){margin-top:0;align-self:start}#kontakt:not(#zz){background:linear-gradient(180deg,var(--cream) 0%,#F5F0E9 30%,#F5F0E9 70%,var(--cream) 100%)}footer:not(#zz){background:var(--cream);padding:0}@media(min-width:901px){#kontakt .kon>.inview:first-child{grid-column:1;grid-row:1}#kontakt .mapcard{grid-column:2;grid-row:1}#kontakt .ft-k:not(#zz){grid-column:1;grid-row:2}#kontakt .credit-k:not(#zz){grid-column:2;grid-row:2;align-self:center;text-align:left}}@media(max-width:900px){#kontakt .credit-k:not(#zz){margin-top:-10px}}@media(max-width:640px){footer:not(#zz){padding:0 0 90px}}</style>
 <style id="crop-fix">@media(max-width:900px){img[src$="sq_kryo_600.webp"]:not(#zz){object-position:50% 72%}}</style>
 <style id="team-glow-fix">/* Юля 04.12: на айфоне под «Olivera & Team» жёлтое пятно – золотое свечение на телефоне убрать */@media (max-width:900px){.team:not(#zz)::before{display:none}}</style>
-<style id="fon-schalter">/* 06.12 Юля: фактура MBH на пробу, переключатель Фон: Сейчас / Фактура 1 (только github.io) */
+<style id="fon-schalter">/* 06.12 Юля: фактура MBH («Фактура 1») на пробу, переключатель Фон: Сейчас / Фактура 1 (только github.io).
+   Юля 06.12: первый блок как «Сейчас», фактура со второго блока, мягкий переход, слабее (середина между «Сейчас» и прежним «Новым») */
 html body.bgn{background-color:var(--cream);background-image:
+  linear-gradient(rgba(247,242,235,.5),rgba(247,242,235,.5)),
   radial-gradient(900px 700px at 0% 4%,rgba(230,213,181,.55),transparent 70%),
   radial-gradient(800px 700px at 100% 20%,rgba(169,132,78,.06),transparent 70%),
   radial-gradient(1000px 800px at 0% 42%,rgba(246,232,226,.7),transparent 70%),
   radial-gradient(900px 700px at 100% 62%,rgba(230,213,181,.55),transparent 70%),
   radial-gradient(900px 700px at 0% 82%,rgba(169,132,78,.05),transparent 70%),
   url(img/bg_putz_olivera.webp);
-  background-size:auto,auto,auto,auto,auto,640px 640px}
-html body.bgn .hx:not(#zz):not(#yy),html body.bgn .fade:not(#zz):not(#yy),html body.bgn .fade-sand:not(#zz):not(#yy),html body.bgn .tech:not(#zz):not(#yy),html body.bgn #kontakt:not(#zz):not(#yy),html body.bgn footer:not(#zz):not(#yy){background:transparent}
-@media(min-width:901px){html body.bgn .hx-veil:not(#zz):not(#yy){display:none}
-  html body.bgn .hx-ph{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%),linear-gradient(0deg,transparent 0%,rgba(0,0,0,.15) 8%,#000 26%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 16%),linear-gradient(0deg,transparent 0%,rgba(0,0,0,.15) 8%,#000 26%);mask-composite:intersect}}
+  background-size:auto,auto,auto,auto,auto,auto,640px 640px}
+html body.bgn .fade:not(#zz):not(#yy),html body.bgn .fade-sand:not(#zz):not(#yy),html body.bgn .tech:not(#zz):not(#yy),html body.bgn #kontakt:not(#zz):not(#yy),html body.bgn footer:not(#zz):not(#yy){background:transparent}
+html body.bgn #behandlungen:not(#zz){background:linear-gradient(180deg,var(--cream) 0,rgba(247,242,235,.6) 120px,rgba(247,242,235,0) 300px)}
 .fon-sw{position:fixed;right:16px;top:118px;z-index:55;display:flex;align-items:center;gap:4px;padding:4px 4px 4px 12px;border-radius:99px;background:rgba(251,248,243,.96);border:1px solid var(--line);box-shadow:0 12px 30px -18px rgba(74,56,38,.55);font:500 13px/1 var(--sans);color:var(--ink2);transition:top .6s var(--ease)}
 .fon-sw span{margin-right:4px}
 .fon-sw button{border:1px solid transparent;background:transparent;border-radius:99px;padding:8px 13px;cursor:pointer;font:inherit;color:var(--ink2);transition:background .25s,border-color .25s}
