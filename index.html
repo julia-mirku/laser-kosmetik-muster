@@ -1081,7 +1081,7 @@ html.rosa body .tabs .tab:not([aria-selected="true"]):hover:not(#zz){background:
 <style id="kon-fix">#kontakt .ft-k:not(#zz){border-top:0;padding-top:4px}#kontakt .credit-k:not(#zz){margin-top:0;align-self:start}#kontakt:not(#zz){background:linear-gradient(180deg,var(--cream) 0%,#F5F0E9 30%,#F5F0E9 70%,var(--cream) 100%)}footer:not(#zz){background:var(--cream);padding:0}@media(min-width:901px){#kontakt .kon>.inview:first-child{grid-column:1;grid-row:1}#kontakt .mapcard{grid-column:2;grid-row:1}#kontakt .ft-k:not(#zz){grid-column:1;grid-row:2}#kontakt .credit-k:not(#zz){grid-column:2;grid-row:2;align-self:center;text-align:left}}@media(max-width:900px){#kontakt .credit-k:not(#zz){margin-top:-10px}}@media(max-width:640px){footer:not(#zz){padding:0 0 90px}}</style>
 <style id="crop-fix">@media(max-width:900px){img[src$="sq_kryo_600.webp"]:not(#zz){object-position:50% 72%}}</style>
 <style id="team-glow-fix">/* Юля 04.12: на айфоне под «Olivera & Team» жёлтое пятно – золотое свечение на телефоне убрать */@media (max-width:900px){.team:not(#zz)::before{display:none}}</style>
-<style id="fon-schalter">/* 06.12 Юля: фактура MBH на пробу, переключатель Фон: Сейчас / Новый (только github.io) */
+<style id="fon-schalter">/* 06.12 Юля: фактура MBH на пробу, переключатель Фон: Сейчас / Фактура 1 (только github.io) */
 html body.bgn{background-color:var(--cream);background-image:
   radial-gradient(900px 700px at 0% 4%,rgba(230,213,181,.55),transparent 70%),
   radial-gradient(800px 700px at 100% 20%,rgba(169,132,78,.06),transparent 70%),
@@ -1100,7 +1100,7 @@ html body.bgn .hx:not(#zz):not(#yy),html body.bgn .fade:not(#zz):not(#yy),html b
 .fon-sw button[aria-pressed="true"]{background:var(--blush2);border-color:rgba(183,119,106,.45);color:var(--ink)}
 @media(max-width:900px){.fon-sw{right:10px;font-size:12.5px}.fon-sw button{padding:7px 11px}}
 </style>
-<div class="fon-sw" id="fonSw" role="group" aria-label="Фон"><span>Фон:</span><button type="button" data-bg="now" aria-pressed="false">Сейчас</button><button type="button" data-bg="new" aria-pressed="true">Новый</button></div>
+<div class="fon-sw" id="fonSw" role="group" aria-label="Фон"><span>Фон:</span><button type="button" data-bg="now" aria-pressed="false">Сейчас</button><button type="button" data-bg="new" aria-pressed="true">Фактура 1</button></div>
 <script>(function(){var b=document.body,w=document.getElementById('fonSw'),h=document.querySelector('.hdr');
 function set(v){b.classList.toggle('bgn',v==='new');w.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.bg===v?'true':'false')})}
 set(/[?&]bg=now/.test(location.search)?'now':'new');
