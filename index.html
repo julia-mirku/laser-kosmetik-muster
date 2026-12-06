@@ -1094,14 +1094,14 @@ html body.bgn{background-color:var(--cream);background-image:
   background-size:auto,auto,auto,auto,auto,auto,640px 640px}
 html body.bgn .fade:not(#zz):not(#yy),html body.bgn .fade-sand:not(#zz):not(#yy),html body.bgn .tech:not(#zz):not(#yy),html body.bgn #kontakt:not(#zz):not(#yy),html body.bgn footer:not(#zz):not(#yy){background:transparent}
 html body.bgn #behandlungen:not(#zz){background:linear-gradient(180deg,var(--cream) 0,rgba(247,242,235,.6) 120px,rgba(247,242,235,0) 300px)}
-/* Юля 06.12: в первом блоке слева чуть-чуть фактуры, слабее 2-го блока, гаснет к фото; одна мягкая маска, без обрезов */
+/* Юля 06.12: в первом блоке слева фактура той же силы, что ниже, размывается и гаснет до фото; одна мягкая маска, без обрезов */
 html body.bgn .hx::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
   background-image:linear-gradient(rgba(247,242,235,.5),rgba(247,242,235,.5)),url(img/bg_putz_olivera.webp);background-size:auto,640px 640px;
-  -webkit-mask-image:radial-gradient(ellipse 42% 62% at 0% 46%,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.2) 75%,transparent 100%);
-  mask-image:radial-gradient(ellipse 42% 62% at 0% 46%,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.2) 75%,transparent 100%)}
+  -webkit-mask-image:radial-gradient(ellipse 37% 62% at 0% 44%,#000 0%,#000 38%,rgba(0,0,0,.55) 66%,rgba(0,0,0,.15) 86%,transparent 100%);
+  mask-image:radial-gradient(ellipse 37% 62% at 0% 44%,#000 0%,#000 38%,rgba(0,0,0,.55) 66%,rgba(0,0,0,.15) 86%,transparent 100%)}
 @media(max-width:900px){html body.bgn .hx::before{
-  -webkit-mask-image:radial-gradient(ellipse 75% 20% at 0% 74%,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.2) 75%,transparent 100%);
-  mask-image:radial-gradient(ellipse 75% 20% at 0% 74%,rgba(0,0,0,.85) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.2) 75%,transparent 100%)}}
+  -webkit-mask-image:radial-gradient(ellipse 110% 20% at 0% 78%,#000 0%,#000 38%,rgba(0,0,0,.55) 66%,rgba(0,0,0,.15) 86%,transparent 100%);
+  mask-image:radial-gradient(ellipse 110% 20% at 0% 78%,#000 0%,#000 38%,rgba(0,0,0,.55) 66%,rgba(0,0,0,.15) 86%,transparent 100%)}}
 .fon-sw{position:fixed;right:16px;top:118px;z-index:55;display:flex;align-items:center;gap:4px;padding:4px 4px 4px 12px;border-radius:99px;background:rgba(251,248,243,.96);border:1px solid var(--line);box-shadow:0 12px 30px -18px rgba(74,56,38,.55);font:500 13px/1 var(--sans);color:var(--ink2);transition:top .6s var(--ease)}
 .fon-sw span{margin-right:4px}
 .fon-sw button{border:1px solid transparent;background:transparent;border-radius:99px;padding:8px 13px;cursor:pointer;font:inherit;color:var(--ink2);transition:background .25s,border-color .25s}
