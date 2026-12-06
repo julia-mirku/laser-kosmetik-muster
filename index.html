@@ -1108,5 +1108,8 @@ html body.bgn .hx::before{content:"";position:absolute;inset:0;z-index:0;pointer
   html body .hx-in:not(#zz){height:auto;align-self:stretch;justify-content:flex-start;padding-top:calc(var(--bandH,33px) + 102px);padding-bottom:calc(var(--bandH,33px) + 32px)}
   html body .hx-txt:not(#zz){margin-block:auto}}
 </style>
+<style id="skala-fix">/* 06.12: на ширине 641–1099 подписи шкалы налезали друг на друга (IPL/PicoSure, «sichtbares Licht»/Vectus) — разводим */
+@media(min-width:641px) and (max-width:1099px){#scale .mk[data-d="0"] .nm{transform:translateX(-35%)}#scale .mk[data-d="1"] .nm{transform:translateX(35%)}#scale .lbl[style*="left:12%"]{left:0!important}}
+</style>
 </body>
 </html>
