@@ -531,7 +531,7 @@ footer{padding:18px 0 30px}
 
 </style>
 <style id="jr-link-css">[data-jr]{cursor:pointer;pointer-events:auto!important}.jr-link{color:inherit;font:inherit;text-decoration:none;cursor:pointer}.jr-link:hover,.jr-link:focus-visible{text-decoration:underline;text-underline-offset:2px}</style></head>
-<body>
+<body class="bgn">
 
 <div class="entwurf" id="band" data-jr onclick="if(!event.target.closest('a'))window.open('https://webstudio-mirku.ch/','_blank','noopener')"><b>Website-Entwurf</b> von <a class="jr-link" href="https://webstudio-mirku.ch/" target="_blank" rel="noopener">Julia &amp; Robin Mirku</a> · nur zur Ansicht – einige Links und Funktionen sind noch nicht aktiv. · Gefällt Ihnen der Entwurf? Haben Sie schon eine Website, setzen wir ihn auf Wunsch auf Ihre bestehende Adresse – der Link bleibt gleich, nur das Aussehen ändert sich.</div>
 
@@ -1081,7 +1081,7 @@ html.rosa body .tabs .tab:not([aria-selected="true"]):hover:not(#zz){background:
 <style id="kon-fix">#kontakt .ft-k:not(#zz){border-top:0;padding-top:4px}#kontakt .credit-k:not(#zz){margin-top:0;align-self:start}#kontakt:not(#zz){background:linear-gradient(180deg,var(--cream) 0%,#F5F0E9 30%,#F5F0E9 70%,var(--cream) 100%)}footer:not(#zz){background:var(--cream);padding:0}@media(min-width:901px){#kontakt .kon>.inview:first-child{grid-column:1;grid-row:1}#kontakt .mapcard{grid-column:2;grid-row:1}#kontakt .ft-k:not(#zz){grid-column:1;grid-row:2}#kontakt .credit-k:not(#zz){grid-column:2;grid-row:2;align-self:center;text-align:left}}@media(max-width:900px){#kontakt .credit-k:not(#zz){margin-top:-10px}}@media(max-width:640px){footer:not(#zz){padding:0 0 90px}}</style>
 <style id="crop-fix">@media(max-width:900px){img[src$="sq_kryo_600.webp"]:not(#zz){object-position:50% 72%}}</style>
 <style id="team-glow-fix">/* Юля 04.12: на айфоне под «Olivera & Team» жёлтое пятно – золотое свечение на телефоне убрать */@media (max-width:900px){.team:not(#zz)::before{display:none}}</style>
-<style id="fon-schalter">/* 06.12 Юля: фактура MBH («Фактура 1») на пробу, переключатель Фон: Сейчас / Фактура 1 (только github.io).
+<style id="fon-schalter">/* 06.12 Юля: фактура MBH («Фактура 1») — Юля 06.12: «точно ставим фактуру 1», переключатель убран.
    Юля 06.12: первый блок как «Сейчас», фактура со второго блока, мягкий переход, слабее (середина между «Сейчас» и прежним «Новым») */
 html body.bgn{background-color:var(--cream);background-image:
   linear-gradient(rgba(247,242,235,.5),rgba(247,242,235,.5)),
@@ -1102,19 +1102,6 @@ html body.bgn .hx::before{content:"";position:absolute;inset:0;z-index:0;pointer
 @media(max-width:900px){html body.bgn .hx::before{
   -webkit-mask-image:radial-gradient(ellipse 110% 20% at 0% 78%,#000 0%,#000 38%,rgba(0,0,0,.55) 66%,rgba(0,0,0,.15) 86%,transparent 100%);
   mask-image:radial-gradient(ellipse 110% 20% at 0% 78%,#000 0%,#000 38%,rgba(0,0,0,.55) 66%,rgba(0,0,0,.15) 86%,transparent 100%)}}
-.fon-sw{position:fixed;right:16px;top:118px;z-index:55;display:flex;align-items:center;gap:4px;padding:4px 4px 4px 12px;border-radius:99px;background:rgba(251,248,243,.96);border:1px solid var(--line);box-shadow:0 12px 30px -18px rgba(74,56,38,.55);font:500 13px/1 var(--sans);color:var(--ink2);transition:top .6s var(--ease)}
-.fon-sw span{margin-right:4px}
-.fon-sw button{border:1px solid transparent;background:transparent;border-radius:99px;padding:8px 13px;cursor:pointer;font:inherit;color:var(--ink2);transition:background .25s,border-color .25s}
-.fon-sw button:hover{background:rgba(230,213,181,.45)}
-.fon-sw button[aria-pressed="true"]{background:var(--blush2);border-color:rgba(183,119,106,.45);color:var(--ink)}
-@media(max-width:900px){.fon-sw{right:10px;font-size:12.5px}.fon-sw button{padding:7px 11px}}
 </style>
-<div class="fon-sw" id="fonSw" role="group" aria-label="Фон"><span>Фон:</span><button type="button" data-bg="now" aria-pressed="false">Сейчас</button><button type="button" data-bg="new" aria-pressed="true">Фактура 1</button></div>
-<script>(function(){var b=document.body,w=document.getElementById('fonSw'),h=document.querySelector('.hdr');
-function set(v){b.classList.toggle('bgn',v==='new');w.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.bg===v?'true':'false')})}
-set(/[?&]bg=now/.test(location.search)?'now':'new');
-w.addEventListener('click',function(e){var x=e.target.closest('button');if(x)set(x.dataset.bg)});
-function pos(){if(h)w.style.top=(Math.max(0,h.getBoundingClientRect().bottom)+10)+'px'}
-pos();addEventListener('scroll',pos,{passive:true});addEventListener('resize',pos);setInterval(pos,400)})();</script>
 </body>
 </html>
