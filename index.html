@@ -1227,5 +1227,13 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 /* Beschriftung der Skala lesbar (2,9:1 -> 4,6:1), gleiche Farbe wie die Zahlen darunter */
 .scale .lbl{color:var(--muted)}
 </style>
+<style id="kopf-quer">/* 22.12: Telefon quer: Ueberschrift links, Foto rechts wie auf dem Computer, statt zwei Bildschirme nur Foto */
+@media (max-width:900px) and (orientation:landscape) and (max-height:500px){
+html body .hx:not(#zz){flex-direction:row;align-items:center;min-height:100svh}
+html body .hx .hx-ph{position:absolute;top:0;right:0;bottom:0;left:auto;width:50%;height:auto;min-height:0;margin:0;order:0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 16%);mask-image:linear-gradient(90deg,transparent 0,#000 16%)}
+html body .hx .hx-ph img{object-position:50% 86%}
+html body .hx .hx-in{padding-top:90px;padding-bottom:24px}
+html body .hx .hx-txt{max-width:48%}
+}</style>
 </body>
 </html>
