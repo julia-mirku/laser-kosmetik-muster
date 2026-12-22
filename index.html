@@ -537,6 +537,7 @@ footer{padding:18px 0 30px}
 /* Telefon: Monatsleiste ragte rechts aus der Karte («Dez») */
 @media (max-width:420px){.months{gap:2px}}
 </style>
+<style id="ecke-22-12">/* 22.12: Safari malte oben links ein schwarzes Quadrat (blur von .team::before) */.team::before{transform:translateZ(0)}</style>
 </head>
 <body class="bgn">
 
@@ -603,7 +604,7 @@ footer{padding:18px 0 30px}
         </a>
         <a class="row" href="#preise" data-img="2" data-tab="haut">
           <span class="no">03</span>
-          <div><h3>Haut &amp; Gesicht</h3><p>Falten, Poren, Narben, Pigmentflecken, Couperose – mit Palomar Icon 1540, PicoSure und IPL. Dazu Peelings und Tiefenreinigung.</p></div>
+          <div><h3>Haut &amp; Gesicht</h3><p>Falten, Poren, Narben, postinflammatorische Pigmentflecken und Couperose, behandelt mit Palomar Icon 1540, PicoSure und IPL. Dazu Peelings und Tiefenreinigung.</p></div>
           <span class="pr">ab<b>CHF 60</b></span>
           <div class="thumb"><img src="img/pico_gesicht_1400.webp" alt="" loading="lazy" decoding="async"></div>
         </a>
@@ -707,8 +708,9 @@ footer{padding:18px 0 30px}
           <div class="pi"><span>Gesicht ohne Stirn</span><i></i><b>CHF 90</b></div>
           <div class="pgrp">Körper</div>
           <div class="pi"><span>Achseln</span><i></i><b>CHF 66</b></div>
-          <div class="pi"><span>Bikini</span><i></i><b>CHF 66</b></div>
-          <div class="pi"><span>Bikini &amp; Intim</span><i></i><b>CHF 84</b></div>
+          <div class="pi"><span>Bikini Frauen</span><i></i><b>CHF 66</b></div>
+          <div class="pi"><span>Bikini &amp; Intim Frauen</span><i></i><b>CHF 84</b></div>
+          <div class="pi"><span>Bikini &amp; Intim Männer</span><i></i><b>CHF 96</b></div>
           <div class="pi"><span>Unterschenkel</span><i></i><b>CHF 120</b></div>
           <div class="pi"><span>Beine ganz</span><i></i><b>CHF 240</b></div>
           <div class="pi"><span>Arme &amp; Hände</span><i></i><b>CHF 126</b></div>
@@ -741,10 +743,11 @@ footer{padding:18px 0 30px}
           <div class="pi"><span>Aknenarben</span><i></i><b>CHF 180</b></div>
           <div class="pi"><span>Dekolleté</span><i></i><b>CHF 160</b></div>
           <div class="pgrp">PicoSure · Pigmentflecken &amp; Hautverjüngung</div>
-          <div class="pi"><span>Pigmentflecken bis 1/3 Gesicht</span><i></i><b>CHF 100</b></div>
+          <div class="pi"><span>Postinflammatorische Pigmentflecken bis 1/3 Gesicht</span><i></i><b>CHF 100</b></div>
           <div class="pi"><span>Hautverjüngung ganzes Gesicht</span><i></i><b>CHF 200</b></div>
           <div class="pi"><span>Narben bis 7 cm</span><i></i><b>CHF 70</b></div>
           <div class="pi"><span>Narben bis 30 cm</span><i></i><b>CHF 120</b></div>
+          <div class="phinweis" style="grid-column:1/-1;padding:10px 10px 2px;font-size:13px;color:var(--muted)">Melasma und Altersflecken behandeln wir nicht</div>
           <div class="pgrp">IPL · Couperose &amp; Äderchen</div>
           <div class="pi"><span>1–3 Äderchen</span><i></i><b>CHF 60</b></div>
           <div class="pi"><span>Wangen oder Nase</span><i></i><b>CHF 75</b></div>
@@ -800,7 +803,7 @@ footer{padding:18px 0 30px}
 <section class="sec" id="bewertungen">
   <div class="wrap">
     <div class="sec-head inview">
-      <div><div class="eyebrow">Bewertungen</div><h2>Gesagt. <em>Bestätigt.</em></h2></div>
+      <div><div class="eyebrow">Bewertungen</div><h2>Gesagt. <em>Bestätigt</em></h2></div>
       <p class="lead">Was wir versprechen – und was unsere Kundinnen auf Google darüber schreiben. Tippen Sie auf ein Thema.</p>
     </div>
     <div class="proof inview">
@@ -838,13 +841,13 @@ footer{padding:18px 0 30px}
     </div>
     <div class="care inview">
       <div class="ct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><h3>Vor Ihrem Termin</h3><small>Bitte vorher sagen</small></div>
-      <p style="color:var(--ink2);font-size:15px">Zu Ihrer Sicherheit behandeln wir nicht, wenn eines davon zutrifft – bitte sagen Sie es uns vorher:</p>
+      <p style="color:var(--ink2);font-size:15px">Zu Ihrer Sicherheit behandeln wir nicht, wenn einer dieser Punkte zutrifft:</p>
       <ul>
         <li>Schwangerschaft oder Stillzeit</li>
         <li>Frische Bräune (in den letzten 4 Wochen), Selbstbräuner oder Bräunungskapseln</li>
         <li>Lichtsensibilisierende Medikamente oder gesundheitliche Beschwerden</li>
-        <li>Tattoos, Narben oder Hautreizungen in der Behandlungszone</li>
       </ul>
+      <p style="color:var(--ink2);font-size:15px;margin-top:12px">Tattoos, Narben oder Hautreizungen in der Behandlungszone melden Sie uns bitte vorher.</p>
     </div>
   </div>
 </section>
@@ -1018,9 +1021,11 @@ footer{padding:18px 0 30px}
   var H=[['So','Sonntag',null],['Mo','Montag','08:00–20:00'],['Di','Dienstag','08:00–20:00'],['Mi','Mittwoch','08:00–20:00'],['Do','Donnerstag','08:00–20:00'],['Fr','Freitag','08:00–20:00'],['Sa','Samstag','08:00–12:00']];
   var order=[1,2,3,4,5,6,0],dw=document.getElementById('days'),out=document.getElementById('dayout'),today=new Date().getDay();
   order.forEach(function(i){var b=document.createElement('button');b.type='button';b.className='day'+(i==today?' today':'');b.textContent=H[i][0];b.dataset.i=i;b.addEventListener('click',function(){sel(i)});dw.appendChild(b)});
-  var nd=new Date(),ft=['24.12','25.12','26.12','31.12','1.1','2.1'].indexOf(nd.getDate()+'.'+(nd.getMonth()+1))>=0;
-  function sel(i){[].forEach.call(dw.children,function(b){b.setAttribute('aria-pressed',+b.dataset.i==i?'true':'false')});var h=H[i];
-    if(ft&&i==today){out.innerHTML='Zeiten auf Anfrage<small>'+h[1]+' · heute · Online-Buchung jederzeit möglich</small>';return}
+  /* 25./26.12 und 1./2.1: «Zeiten auf Anfrage»; jeder Tagesknopf prüft sein eigenes Datum in den nächsten 7 Tagen. 24.12 und 31.12 normale Zeiten (Julia 19.12) */
+  var FT={'25.12':'25. Dezember','26.12':'26. Dezember','1.1':'1. Januar','2.1':'2. Januar'};
+  function feier(i){var n=new Date(),d=new Date(n.getFullYear(),n.getMonth(),n.getDate()+(i-n.getDay()+7)%7);return FT[d.getDate()+'.'+(d.getMonth()+1)]}
+  function sel(i){[].forEach.call(dw.children,function(b){b.setAttribute('aria-pressed',+b.dataset.i==i?'true':'false')});var h=H[i],f=feier(i);
+    if(f){out.innerHTML='Zeiten auf Anfrage<small>'+h[1]+', '+f+(i==today?' · heute':'')+' · Online-Buchung jederzeit möglich</small>';return}
     out.innerHTML=(h[2]?h[2]+' Uhr':'Geschlossen')+'<small>'+h[1]+(i==today?' · heute':'')+(h[2]?' · Termine nach Vereinbarung':' · Online-Buchung jederzeit möglich')+'</small>'}
   sel(today);
 
@@ -1192,7 +1197,9 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 /* Punkt in Knöpfen nicht zusammendrücken */
 .btn-gold i{flex:none}
 /* Route-Knopf auf dem Foto: heller Text wie alle Knöpfe */
-.mapcard .over span.btn{color:#FBF6EC;font-size:14px}
+.mapcard .over span.btn{color:#FBF6EC}
+/* 320–359: Route-Knopf passt nicht neben die Adresse, eigene Zeile */
+@media (max-width:359px){.mapcard .over{flex-wrap:wrap}}
 /* 641–900: Knopf in der Kopfzeile rechts */
 @media (max-width:900px){.hdr .logo{margin-right:auto}}
 /* Skala: Strich von Vectus nicht durch die Beschriftung darüber */
